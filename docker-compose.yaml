@@ -1,0 +1,6 @@
+services:
+  inventarioapi:
+    build: .
+    container_name: inventarioapi_prod
+    ports:
+      - "8088:8080"
